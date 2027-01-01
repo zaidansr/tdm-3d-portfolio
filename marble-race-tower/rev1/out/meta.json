@@ -1,0 +1,120 @@
+{
+  "marble_radius_mm": 6.0,
+  "spawns": [
+    [
+      -69.153,
+      -46.798,
+      384.817
+    ],
+    [
+      42.927,
+      -41.92,
+      382.602
+    ],
+    [
+      -75.996,
+      -34.595,
+      385.402
+    ],
+    [
+      51.463,
+      -30.848,
+      384.118
+    ],
+    [
+      -80.705,
+      -21.421,
+      385.921
+    ],
+    [
+      57.205,
+      -18.1,
+      385.42
+    ]
+  ],
+  "spawn_lanes": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+  ],
+  "finish_zone": {
+    "x_min": -19.0,
+    "x_max": 19.0,
+    "y_min": -93.0,
+    "y_max": -50.0,
+    "z_min": 10.0,
+    "z_max": 30.0
+  },
+  "flaw_zones": {
+    "flaw_1_derailment": {
+      "lane": "A",
+      "position": [
+        83.5,
+        -0.2,
+        258.8
+      ],
+      "parameters": [
+        "BANK_ANGLE_DEG",
+        "OUTER_WALL_H"
+      ],
+      "values": [
+        0.0,
+        3.2
+      ],
+      "start": [
+        33.3,
+        -50.0,
+        274.1
+      ],
+      "end": [
+        33.7,
+        50.0,
+        246.1
+      ],
+      "description": "Unbanked sweep with an outer wall below marble centre height, after the steep drop"
+    },
+    "flaw_2_stall": {
+      "lane": "B",
+      "position": [
+        -0.1,
+        -62.0,
+        203.3
+      ],
+      "parameters": [
+        "TRANSFER_SLOPE_DEG"
+      ],
+      "values": [
+        0.8
+      ],
+      "start": [
+        0.0,
+        0.0,
+        205.9
+      ],
+      "end": [
+        -45.1,
+        -62.0,
+        202.6
+      ],
+      "description": "Transfer chute too shallow to overcome rolling resistance"
+    },
+    "flaw_3_jam": {
+      "lane": "A",
+      "position": [
+        0.0,
+        0.0,
+        132.7
+      ],
+      "parameters": [
+        "LOWER_FUNNEL_THROAT_DIA"
+      ],
+      "values": [
+        11.4
+      ],
+      "description": "Lower funnel bore is narrower than the 12.0 mm marble"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "marble_radius_mm": 6.0,
+  "spawns": [
+    [
+      -69.153,
+      -46.798,
+      384.817
+    ],
+    [
+      42.927,
+      -41.92,
+      382.602
+    ],
+    [
+      -75.996,
+      -34.595,
+      385.402
+    ],
+    [
+      51.463,
+      -30.848,
+      384.118
+    ],
+    [
+      -80.705,
+      -21.421,
+      385.921
+    ],
+    [
+      57.205,
+      -18.1,
+      385.42
+    ]
+  ],
+  "spawn_lanes": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+  ],
+  "finish_zone": {
+    "x_min": -19.0,
+    "x_max": 19.0,
+    "y_min": -93.0,
+    "y_max": -50.0,
+    "z_min": 10.0,
+    "z_max": 30.0
+  },
+  "flaw_zones": {
+    "flaw_1_derailment": {
+      "lane": "A",
+      "position": [
+        83.5,
+        -0.2,
+        258.8
+      ],
+      "parameters": [
+        "BANK_ANGLE_DEG",
+        "OUTER_WALL_H"
+      ],
+      "values": [
+        25.0,
+        14.0
+      ],
+      "start": [
+        33.3,
+        -50.0,
+        274.1
+      ],
+      "end": [
+        33.7,
+        50.0,
+        246.1
+      ],
+      "description": "Fixed in Rev 2: sweep after the steep drop is banked, with an outer wall above marble centre height"
+    },
+    "flaw_2_stall": {
+      "lane": "B",
+      "position": [
+        -0.1,
+        -62.0,
+        188.7
+      ],
+      "parameters": [
+        "TRANSFER_SLOPE_DEG"
+      ],
+      "values": [
+        5.0
+      ],
+      "start": [
+        0.0,
+        0.0,
+        205.2
+      ],
+      "end": [
+        -45.1,
+        -62.0,
+        184.9
+      ],
+      "description": "Fixed in Rev 2: transfer chute slope is well above the ~1.4 deg rolling-resistance angle"
+    },
+    "flaw_3_jam": {
+      "lane": "A",
+      "position": [
+        0.0,
+        0.0,
+        132.7
+      ],
+      "parameters": [
+        "LOWER_FUNNEL_THROAT_DIA"
+      ],
+      "values": [
+        11.4
+      ],
+      "description": "Open in Rev 2: lower funnel bore is narrower than the 12.0 mm marble"
+    }
+  },
+  "rev2": {
+    "parameters": {
+      "BANK_ANGLE_DEG": 25.0,
+      "OUTER_WALL_H": 14.0,
+      "TRANSFER_SLOPE_DEG": 5.0,
+      "LOWER_FUNNEL_THROAT_DIA": 11.4
+    },
+    "rev1_parameters": {
+      "BANK_ANGLE_DEG": 0.0,
+      "OUTER_WALL_H": 3.2,
+      "TRANSFER_SLOPE_DEG": 0.8,
+      "LOWER_FUNNEL_THROAT_DIA": 11.4
+    },
+    "fixed": [
+      "flaw_1_derailment",
+      "flaw_2_stall"
+    ],
+    "open": [
+      "flaw_3_jam"
+    ]
+  }
+}

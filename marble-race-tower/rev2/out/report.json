@@ -1,0 +1,33 @@
+{
+  "size_mm": [
+    199.6,
+    199.0,
+    400.0
+  ],
+  "min_z_mm": 0.0,
+  "max_radius_mm": 99.8,
+  "height_mm": 400.0,
+  "volume_cm3": 772.21,
+  "mesh_volume_cm3": 770.38,
+  "watertight": true,
+  "winding_consistent": true,
+  "is_valid": true,
+  "solids": 1,
+  "mesh_bodies": 1,
+  "triangle_count": 440980,
+  "spawn_distance_mm": [
+    7.624,
+    7.632,
+    7.627,
+    7.63,
+    7.638,
+    7.617
+  ],
+  "min_path_to_mesh_mm": {
+    "A_upper": 7.595,
+    "A_lower": 7.603,
+    "B_upper": 7.598,
+    "B_lower": 7.545
+  },
+  "build_seconds": 41.3
+}

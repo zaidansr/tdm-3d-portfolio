@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+
+vid_frames/
+.env
+*.pyc
+
+
+docs/
+**/pdf_contact_sheet.png
+

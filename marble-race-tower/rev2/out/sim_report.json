@@ -1,0 +1,129 @@
+{
+  "rev": "rev2",
+  "stl": "tower_rev2.stl",
+  "duration_s": 12.0,
+  "dt_s": 0.001,
+  "fps": 30,
+  "sim_wall_s": 78.28,
+  "n_marbles": 6,
+  "n_finished": 3,
+  "n_derailed": 0,
+  "n_stalled_or_jammed": 3,
+  "completion_rate_pct": 50.0,
+  "marbles": [
+    {
+      "id": 0,
+      "lane": "A",
+      "release_s": 0.05,
+      "status": "stalled_or_jammed",
+      "finish_time_s": null,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": 7.115,
+      "stalled_pos_mm": [
+        0.31,
+        0.04,
+        131.27
+      ],
+      "final_pos_mm": [
+        -0.22,
+        0.18,
+        131.4
+      ],
+      "max_speed_mm_s": 1017.9
+    },
+    {
+      "id": 1,
+      "lane": "B",
+      "release_s": 0.07,
+      "status": "finished",
+      "finish_time_s": 4.73,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": null,
+      "stalled_pos_mm": null,
+      "final_pos_mm": [
+        -10.5,
+        -80.0,
+        18.32
+      ],
+      "max_speed_mm_s": 892.3
+    },
+    {
+      "id": 2,
+      "lane": "A",
+      "release_s": 0.6,
+      "status": "stalled_or_jammed",
+      "finish_time_s": null,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": 6.605,
+      "stalled_pos_mm": [
+        -0.14,
+        -0.27,
+        119.33
+      ],
+      "final_pos_mm": [
+        -0.15,
+        -0.28,
+        119.48
+      ],
+      "max_speed_mm_s": 1018.8
+    },
+    {
+      "id": 3,
+      "lane": "B",
+      "release_s": 0.62,
+      "status": "finished",
+      "finish_time_s": 5.151,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": null,
+      "stalled_pos_mm": null,
+      "final_pos_mm": [
+        -10.5,
+        -68.0,
+        18.67
+      ],
+      "max_speed_mm_s": 876.6
+    },
+    {
+      "id": 4,
+      "lane": "A",
+      "release_s": 1.15,
+      "status": "stalled_or_jammed",
+      "finish_time_s": null,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": 7.004,
+      "stalled_pos_mm": [
+        1.16,
+        -5.47,
+        141.99
+      ],
+      "final_pos_mm": [
+        -4.35,
+        3.68,
+        142.11
+      ],
+      "max_speed_mm_s": 1018.7
+    },
+    {
+      "id": 5,
+      "lane": "B",
+      "release_s": 1.17,
+      "status": "finished",
+      "finish_time_s": 5.82,
+      "derailed_time_s": null,
+      "derailed_pos_mm": null,
+      "stalled_time_s": null,
+      "stalled_pos_mm": null,
+      "final_pos_mm": [
+        -10.5,
+        -56.02,
+        19.27
+      ],
+      "max_speed_mm_s": 879.1
+    }
+  ]
+}

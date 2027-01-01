@@ -1,0 +1,80 @@
+{
+ "fit_gauge_block": {
+  "size": [
+   104.0,
+   28.0,
+   10.0
+  ],
+  "volume_cm3": 23.681,
+  "solids": 1,
+  "watertight": true
+ },
+ "fit_gauge_pin": {
+  "size": [
+   18.0,
+   15.59,
+   22.0
+  ],
+  "volume_cm3": 2.51,
+  "solids": 1,
+  "watertight": true
+ },
+ "enclosure_base": {
+  "size": [
+   64.0,
+   52.0,
+   24.4
+  ],
+  "volume_cm3": 20.748,
+  "solids": 1,
+  "watertight": true
+ },
+ "enclosure_lid": {
+  "size": [
+   64.0,
+   52.0,
+   4.9
+  ],
+  "volume_cm3": 7.566,
+  "solids": 1,
+  "watertight": true
+ },
+ "enclosure_checks": {
+  "lid_base_overlap_mm3": 0.0,
+  "board_envelope_base_overlap_mm3": 0,
+  "board_envelope_lid_overlap_mm3": 0
+ },
+ "hinged_sd_case": {
+  "size": [
+   101.0,
+   92.0,
+   14.0
+  ],
+  "volume_cm3": 52.442,
+  "solids": 2,
+  "watertight": true
+ },
+ "hinge_checks": {
+  "printed_min_gap_mm": 0.4,
+  "overlap_mm3_by_angle": {
+   "0": 0.0,
+   "15": 0.0,
+   "30": 0.0,
+   "45": 0.0,
+   "60": 0.0,
+   "75": 0.0,
+   "90": 0.0,
+   "105": 0.0,
+   "120": 0.0,
+   "135": 0.0,
+   "150": 0.0,
+   "165": 0.0,
+   "180": 0.0
+  },
+  "captive_overlap_mm3": {
+   "slide_y": 88.04,
+   "lift_z": 8.44,
+   "pull_x": 8.44
+  }
+ }
+}

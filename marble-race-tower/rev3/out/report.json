@@ -1,0 +1,103 @@
+{
+  "size_mm": [
+    199.6,
+    199.0,
+    400.0
+  ],
+  "min_z_mm": 0.0,
+  "max_radius_mm": 99.8,
+  "height_mm": 400.0,
+  "volume_cm3": 773.26,
+  "mesh_volume_cm3": 771.42,
+  "watertight": true,
+  "winding_consistent": true,
+  "is_valid": true,
+  "solids": 1,
+  "mesh_bodies": 1,
+  "triangle_count": 445728,
+  "spawn_distance_mm": [
+    7.624,
+    7.632,
+    7.627,
+    7.63,
+    7.638,
+    7.617
+  ],
+  "min_path_to_mesh_mm": {
+    "A_upper": 7.595,
+    "A_lower": 7.603,
+    "B_upper": 7.598,
+    "B_lower": 7.545
+  },
+  "print_split": {
+    "split_z_mm": 210.0,
+    "pin_count": 6,
+    "pin_dia_mm": 5.0,
+    "key_pin_dia_mm": 4.0,
+    "pin_height_mm": 4.8,
+    "design_radial_clearance_mm": 0.25,
+    "measured_radial_clearance_mm": [
+      0.248,
+      0.248,
+      0.248,
+      0.248,
+      0.248,
+      0.248
+    ],
+    "assembled_overlap_mm3": 0.0,
+    "joint_face_area_mm2": 711.1,
+    "stage_limit_mm": [
+      200.0,
+      200.0,
+      215.0
+    ],
+    "bambu_build_volume_mm": [
+      256.0,
+      256.0,
+      256.0
+    ],
+    "tower_rev3_stage1_lower": {
+      "size_mm": [
+        199.6,
+        198.4,
+        214.8
+      ],
+      "min_z_mm": 0.0,
+      "max_radius_mm": 99.8,
+      "height_mm": 214.8,
+      "volume_cm3": 548.72,
+      "mesh_volume_cm3": 547.59,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_valid": true,
+      "solids": 1,
+      "mesh_bodies": 1,
+      "triangle_count": 272000,
+      "fits_stage_limit": true,
+      "fits_bambu_256": true
+    },
+    "tower_rev3_stage2_upper": {
+      "size_mm": [
+        199.6,
+        199.0,
+        190.0
+      ],
+      "min_z_mm": 0.0,
+      "max_radius_mm": 99.8,
+      "height_mm": 190.0,
+      "volume_cm3": 224.18,
+      "mesh_volume_cm3": 223.48,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_valid": true,
+      "solids": 1,
+      "mesh_bodies": 1,
+      "triangle_count": 186514,
+      "fits_stage_limit": true,
+      "fits_bambu_256": true
+    },
+    "unified_fits_bambu_256": false,
+    "bambu_256_pass": true
+  },
+  "build_seconds": 53.6
+}
